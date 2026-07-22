@@ -1,0 +1,251 @@
+{
+  "source": "https://tuhoc.dolenglish.vn/category/tong-hop-bai-mau-ielts-writing-task-1-sample",
+  "description": "Dataset các câu hỏi IELTS Writing Task 1 (Academic) kèm ảnh biểu đồ, thu thập từ DOL English (tuhoc.dolenglish.vn)",
+  "total_items": 27,
+  "data": [
+    {
+      "id": 1,
+      "chart_type": "Pie Chart",
+      "topic": "Australian school leavers",
+      "question": "The charts show what Australian school leavers did immediately after leaving secondary school. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI2XzAxLnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-pie-chart-topic-australian-school-leavers"
+    },
+    {
+      "id": 2,
+      "chart_type": "Map",
+      "topic": "Building's Ground",
+      "question": "The plans below show how the ground of a particular building has changed over time. Summarize the information by selecting and reporting the main features.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI2XzAyLnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-map-topic-building-s-ground"
+    },
+    {
+      "id": 3,
+      "chart_type": "Table",
+      "topic": "Spending on health",
+      "question": "The table below shows information about spending on health in five different countries in 2002.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI2XzAzLnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-table-topic-spending-on-health"
+    },
+    {
+      "id": 4,
+      "chart_type": "Line Graph",
+      "topic": "Total Births & Deaths in a European Country",
+      "question": "The graph below shows the total births and the deaths in a European country from 1950 to 2050. Summarise the information by selecting and reporting the main features and give comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI2XzA0LnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-line-graph-topic-total-births-and-deaths-in-a-european-country"
+    },
+    {
+      "id": 5,
+      "chart_type": "Map",
+      "topic": "Room for Training Sessions",
+      "question": "The plans show the room layouts for training session for up to ten people and more than ten people. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI2XzA1LnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-map-topic-room-for-training-sessions"
+    },
+    {
+      "id": 6,
+      "chart_type": "Pie Chart",
+      "topic": "World's forests",
+      "question": "The pie charts give information about the world's forests in five different regions. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI2XzA2LnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-pie-chart-topic-worlds-forests"
+    },
+    {
+      "id": 7,
+      "chart_type": "Bar Chart",
+      "topic": "Favourite subjects",
+      "question": "The chart below shows information about the favourite subjects of 60 students from two schools, school A and school B. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI2XzA3LnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-bar-chart-topic-favourite-subjects"
+    },
+    {
+      "id": 8,
+      "chart_type": "Table",
+      "topic": "Unemployment Rate in 9 countries",
+      "question": "The graph below shows the percentage of people unemployed in the total labour work force across 9 countries in 1994 and 2004. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI2XzA4XzIwMjYtMDctMDEwNzUzMTAucG5n",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-map-table-topic-unemployment-rate-in-9-countries"
+    },
+    {
+      "id": 9,
+      "chart_type": "Bar Chart",
+      "topic": "Carbon emissions of fossil fuels",
+      "question": "The chart below shows the level of carbon emissions of three types of fossil fuel in the United Kingdom from 1990-2010.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI2XzExLnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-bar-chart-topic-carbon-emissions-of-fossil-fuels"
+    },
+    {
+      "id": 10,
+      "chart_type": "Process",
+      "topic": "Applying for a driving license",
+      "question": "The diagram below shows the usual process a person must go through when applying for a driving license in one state in the US. Summarise the information by selecting and reporting the main features, and make comparisons.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9GQ19XVDFfMjAyNVExXzQzLnBuZw==",
+      "band_score": "8.5+",
+      "note": "Forecast (Dự đoán đề) chứ không phải đề thi thật",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-process-topic-applying-for-a-driving-license"
+    },
+    {
+      "id": 11,
+      "chart_type": "Bar Chart",
+      "topic": "Ages of Marriage",
+      "question": "The charts below give information on the ages of people when they got married in one particular country in 1996 and 2008. Summarize the information by selecting and repairing the main features, and make comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI1XzU0LnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-ages-of-marriage"
+    },
+    {
+      "id": 12,
+      "chart_type": "Bar Chart",
+      "topic": "Films and Ticket sales",
+      "question": "The graphs below show the total percentage of films released and the total percentage of ticket sales in 1996 and 2000 in a country. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI1XzUwLnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-films-and-ticket-sales"
+    },
+    {
+      "id": 13,
+      "chart_type": "Line Graph",
+      "topic": "Mobile phone sales by manufacturers",
+      "question": "The line graph below illustrates the proportion of mobile phone sales by three manufacturers (Motorola, Nokia and Sony Ericsson) between 1994 and 2004.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI1XzQ5LnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-mobile-phone-sales-by-manufacturers"
+    },
+    {
+      "id": 14,
+      "chart_type": "Pie Chart",
+      "topic": "Teachers' Response Regarding Foreign Language Learning",
+      "question": "The pie charts below show responses by teachers of foreign languages in Britain to a survey concerning why their students are learning a foreign language. The first chart shows the main reason for learning a foreign language. The second chart shows how many teachers felt that there has been a recent change in the reason.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI1XzQ4LnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-teachers-response-regarding-foreign-language-learning"
+    },
+    {
+      "id": 15,
+      "chart_type": "Table",
+      "topic": "Situation of Marriage in Australia",
+      "question": "The table below gives information about the situation of marriage and age from 1960 to 2000 in Australia.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI1XzQ3LnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-situation-of-marriage-in-australia"
+    },
+    {
+      "id": 16,
+      "chart_type": "Table",
+      "topic": "Annual Milk Production",
+      "question": "The table below shows the production of milk annually in four countries in 1990, 2000 and 2010.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI1XzQ2LnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-annual-milk-production"
+    },
+    {
+      "id": 17,
+      "chart_type": "Table",
+      "topic": "Kinds of Accommodation in the UK",
+      "question": "The table below shows percentages of residents in four kinds of living places in different regions in a particular city in the UK.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI1XzQzLnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-kinds-of-accommodation-in-the-uk"
+    },
+    {
+      "id": 18,
+      "chart_type": "Pie Chart",
+      "topic": "Booking online English courses",
+      "question": "The pie charts below show the methods used by international students when booking online English courses in three different countries in 2009 and 2010.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI1XzQyLnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-booking-online-english-courses"
+    },
+    {
+      "id": 19,
+      "chart_type": "Bar Chart",
+      "topic": "Renewable energy share",
+      "question": "The bar chart below shows the proportion of renewable energy of total supply in 2000, 2004, and 2007.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI0XzI1LnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-bar-chart-renewable-energy-share"
+    },
+    {
+      "id": 20,
+      "chart_type": "Bar Chart",
+      "topic": "Spending by 18-20 year olds on five products",
+      "question": "The chart below shows the spending (in millions) by 18-20 years old in one country on five different products in 2010 and 2014.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9XVDFfMjAyNTAzMDYucG5n",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-ielts-writing-task-1-ngay-06-03-2025-kem-bai-mau-sample-tu-vung"
+    },
+    {
+      "id": 21,
+      "chart_type": "Table",
+      "topic": "Students studying in six departments at an Australian university",
+      "question": "The table shows information about students studying in six different departments at an Australian university in 2009. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9XVDFfMjAyNDEwMjYucG5n",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-ielts-writing-task-1-ngay-26-10-2024-kem-bai-mau-sample-tu-vung"
+    },
+    {
+      "id": 22,
+      "chart_type": "Bar Chart",
+      "topic": "Secondary and higher education attendance by gender in four world regions",
+      "question": "The first chart below shows the percentage of school-aged girls and boys who were at secondary school in four regions of the world in 2000. The second chart shows the percentages of college-aged men and women in higher education in the same year.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9XVDFfMjAyNTAyMjIucG5n",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-ielts-writing-task-1-ngay-22-02-2025-kem-bai-mau-sample-tu-vung"
+    },
+    {
+      "id": 23,
+      "chart_type": "Line Chart",
+      "topic": "Australian workforce in five industries",
+      "question": "The graph below shows the percentage of the Australian workforce in five industries between 1962 and 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9XVDFfMjAyNDAzMDdfMjAyNC0wNC0wMzAzNTU1OS5wbmc=",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-ielts-writing-task-1-ngay-07-03-2024-kem-bai-mau-sample-tu-vung"
+    },
+    {
+      "id": 24,
+      "chart_type": "Bar Chart",
+      "topic": "Industrial working hours in four European countries",
+      "question": "The charts below show the figure for hours per week in the industrial sector in four European countries in 2002. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDIzXzM4XzIwMjUtMTAtMTQxMDM3MDEucG5n",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-bar-chart-industrial-working-hours"
+    },
+    {
+      "id": 25,
+      "chart_type": "Line Graph",
+      "topic": "Immigration trends (USA, Canada, Australia)",
+      "question": "The line graph shows the number of immigrants to 3 different countries (USA, Canada, Australia) from 1991 to 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDIzXzI3XzIwMjUtMDktMTUwMzQyMTAucG5n",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-line-graph-topic-immigration-trends"
+    },
+    {
+      "id": 26,
+      "chart_type": "Table",
+      "topic": "Free time activities of adults in rural & urban areas",
+      "question": "The table shows information about adults living in rural and urban areas who took part in 4 different free time activities (Reading, Animated play, Playing, Photography) in 1990 and 2010. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI1XzI3LnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-free-time-activities-of-adults-in-rural-and-urban-areas"
+    },
+    {
+      "id": 27,
+      "chart_type": "Pie Chart",
+      "topic": "University Student Satisfaction with School Facilities",
+      "question": "The charts provide information about students in 2007 who were happy with different facilities at a university in the UK.",
+      "image_url": "https://img.dolenglish.vn/rs:auto:::0/w:712/q:80/format:best/aHR0cHM6Ly9zdWlqbTljbG91b2JqLnZjZG4uY2xvdWQvUFVCTElDL01FRElBL1NBTVBMRV9SX1dUMV8yMDI1XzUyLnBuZw==",
+      "band_score": "8.5+",
+      "source_url": "https://tuhoc.dolenglish.vn/blog/de-thi-that-ielts-writing-task-1-kem-bai-mau-sample-tu-vung-topic-university-student-satisfaction-with-school-facilities"
+    }
+  ]
+}

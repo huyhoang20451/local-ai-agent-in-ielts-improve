@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "ielts-agent-mcp": {
+      "command": "C:\\Python312\\python.exe",
+      "args": [
+        "-u",
+        "C:\\Users\\User\\local-ai-agent-in-ielts-improve\\mcp-server\\main_mcp\\run_mcp_stdio.py"
+      ],
+      "cwd": "C:\\Users\\User\\local-ai-agent-in-ielts-improve\\mcp-server\\main_mcp",
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "LLAMA_CPP_API_URL": "http://localhost:8080/v1",
+        "LLM_MODEL": "local-model"
+      }
+    }
+  }
+}
